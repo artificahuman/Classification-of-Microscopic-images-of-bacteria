@@ -1,0 +1,18 @@
+# IDE
+.idea/
+
+# Data
+data/
+data_raw/
+
+# Models
+models/
+*.pt
+*.pth
+
+# Outputs
+outputs/
+
+# Python
+__pycache__/
+*.pyc
